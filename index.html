@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allen Thavar | Portfolio</title>
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- AOS (scroll fade-in) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-GYbPHo7CkQEQJvT4C9vPNoYd5S2sHPyUeT9V+Pj7mJ8pMjtI5l8zv9LhplYk6GqWSdA6u0pLX7BWp7ZB5c5S5g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Cursor particle canvas -->
+  <canvas id="cursor-canvas"></canvas>
+
+  <!-- Section indicator dots -->
+  <nav class="section-indicator">
+    <a href="#home" data-section="home" class="indicator-dot active"></a>
+    <a href="#about" data-section="about" class="indicator-dot"></a>
+    <a href="#achievements" data-section="achievements" class="indicator-dot"></a>
+    <a href="#portfolio" data-section="portfolio" class="indicator-dot"></a>
+    <a href="#contact" data-section="contact" class="indicator-dot"></a>
+  </nav>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Allen Thavar</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Theme toggle -->
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        🌙
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HOME / HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <span class="tagline">
+          <span class="tag-dot"></span>
+          Computer Engineering • CRCE
+        </span>
+
+        <h1>Hi, I'm Allen Thavar</h1>
+
+        <!-- Typing effect target -->
+        <p id="intro-typing" class="hero-intro">
+          A passionate computer engineering student at Fr. Conceicao Rodrigues 
+          College of Engineering, Bandra, with a keen interest in cyber security
+          and love for sports. Driven to learn, lead and create meaningful impact.
+          Building ideas with clarity, creativity and purpose.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Hero Photo -->
+      <div class="hero-visual" data-tilt>
+        <div class="hero-photo-wrapper">
+          <div class="hero-photo-inner">
+            <img src="images/profilephoto.jpeg" alt="Photo of Allen Thavar">
+          </div>
+          <div class="hero-badge">
+            Computer Engineering Student
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-page" data-aos="fade-up" data-aos-duration="900">
+      <section class="about-me parallax-layer">
+        <h1 class="section-title">About Me</h1>
+        <p>
+          I enjoy hacking, building websites, solving coding problems, and exploring new tools that improve the way we interact with technology.
+          I believe in learning by doing, and I constantly work on projects that help me strengthen my practical skills and creativity.
+          Whether it’s teamwork, leadership, or individual tasks, I always give my best and stay focused on achieving results.
+          Over time, I have developed strong communication, leadership, and organizational skills that help me adapt to new challenges quickly. 
+          My goal is to build a meaningful career where I can contribute, grow, and inspire others through my work and values.
+        </p>
+      </section>
+
+      <section class="education parallax-layer">
+        <h2>Education</h2>
+        <ul>
+          <li>B.E. in Computer Engineering – Fr. CRCE, Bandra (2025–2029)</li>
+          <li>HSC – Pace Junior Science College (2023–2024), 85.6%</li>
+          <li>SSC – Holy Cross Convent School (2011–2023), 92.4%</li>
+        </ul>
+      </section>
+
+      <section class="skills parallax-layer">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <span>C Programming</span>
+          <span>HTML &amp; CSS</span>
+          <span>JavaScript</span>
+          <span>Teamwork &amp; Collaboration</span>
+          <span>Public Speaking</span>
+          <span>Problem Solving</span>
+          <span>Quick Learner</span>
+          <span>Leadership</span>
+        </div>
+      </section>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="achievements-section" data-aos="fade-up" data-aos-duration="900">
+      <h1 class="section-title">Achievements</h1>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item" data-year="School">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Top 10 in School</h3>
+            <p>Consistently performed well academically and ranked among the top students in school.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-year="Sports">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Won many Sports competitions</h3>
+            <p>Actively participated and won several sports events, reflecting discipline and determination.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-year="Hackathon">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Bit &amp; Build Hackathon</h3>
+            <p>Participated in the Bit &amp; Build Hackathon, collaborating with a team to solve real-world problems.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-year="Public Speaking">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Elocution Competition</h3>
+            <p>Won the Elocution competition in Standard IX, showcasing strong communication and presentation skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="portfolio-page" data-aos="fade-up" data-aos-duration="900">
+      <h1 class="section-title">My Work &amp; Projects</h1>
+
+      <section class="projects">
+        <article class="project-card tilt-card" 
+        data-project="ngo" 
+        data-url='https://preview--connect-for-good-84.lovable.app/?__lovable_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiSFRpbHg3WlUyWVNXQmcxWkg0bHVqa3ZySHh4MSIsInByb2plY3RfaWQiOiIwY2Y3NWNmNS02NGZkLTRmOWYtODUxNi0yNTdjMTNlZTA0ZTEiLCJub25jZSI6ImE1NDFjMWMwNWE2YzJhN2MxYjA0ZjIwM2E1YWJjOGFlIiwiaXNzIjoibG92YWJsZS1hcGkiLCJzdWIiOiIwY2Y3NWNmNS02NGZkLTRmOWYtODUxNi0yNTdjMTNlZTA0ZTEiLCJhdWQiOlsibG92YWJsZS1hcHAiXSwiZXhwIjoxNzY0NTExMzMxLCJuYmYiOjE3NjM5MDY1MzEsImlhdCI6MTc2MzkwNjUzMX0.OYAS7zKg09n06ReUQKaud4EwPvVIA-RMCJi1_PfQFOo'>
+          <h2>NGO CONNECT</h2>
+          <p>NGO Connect is a unified platform that brings donors, volunteers, and NGOs together to make social impact easy, transparent, and accessible.</p>
+          <p><strong>Technologies:</strong> HTML, CSS, JS</p>
+          <button class="btn btn-ghost project-more">More details</button>
+        </article>
+
+        <article class="project-card tilt-card" data-project="portfolio" data-url="reload">
+          <h2>Personal Portfolio Website</h2>
+          <p>The website you're currently viewing! Built using HTML, CSS and JavaScript.</p>
+          <p><strong>Technologies:</strong> HTML, CSS, JS</p>
+          <button class="btn btn-ghost project-more">More details</button>
+        </article>
+      </section>
+
+      <!-- Certificates Grid -->
+      <section class="certificates">
+        <h2>Certificates</h2>
+        <div class="image-grid">
+          <a href="images/certificate1.png" target="_blank">
+          <img src="images/certificate1.png" alt="MATLAB Onramp Certificate">
+          </a>
+          <a href="images/certificate2.png" target="_blank">
+          <img src="images/certificate2.png" alt="Signal Processing Onramp Certificate">
+          </a>
+          <a href="images/certificate3.png" target="_blank">
+          <img src="images/certificate3.png" alt="Machine Learning Onramp Certificate">
+          </a>
+          <a href="images/certificate4.jpeg" target="_blank">
+          <img src="images/certificate4.jpeg" alt="Bit N Build Hackathon Certificate">
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-page" data-aos="fade-up" data-aos-duration="900">
+      <h1 class="section-title">Contact Me</h1>
+      <p>Feel free to reach out for collaborations, projects, or questions.</p>
+
+      <div class="contact-layout">
+        <form id="contact-form" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your Name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+
+          <!-- Lottie success animation -->
+          <div id="success-wrapper" class="success-wrapper" aria-hidden="true">
+            <lottie-player
+              id="success-animation"
+              src="https://assets1.lottiefiles.com/packages/lf20_jbrw3hcz.json"
+              background="transparent"
+              speed="1"
+              style="width: 140px; height: 140px;"
+              autoplay>
+            </lottie-player>
+            <p>Thanks! Your message has been sent.</p>
+          </div>
+        </form>
+
+        <!-- Mini map embed -->
+        <div class="mini-map">
+          <h2>Location</h2>
+          <div class="map-wrapper">
+            <iframe
+  title="Fr. Conceicao Rodrigues College of Engineering"
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.865873196534!2d72.81742337519203!3d19.0692363520951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8f5b9a2d3af%3A0x3e3c4c327582f5a1!2sFr.%20Conceicao%20Rodrigues%20College%20of%20Engineering!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+  width="100%"
+  height="100%"
+  style="border:0;"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+            <div class="map-marker"></div>
+          </div>
+
+          <div class="contact-info">
+            <p>Email: <a href="mailto:allenthavar7@gmail.com">allenthavar7@gmail.com</a></p>
+            <p>LinkedIn: <a href="#">https://www.linkedin.com/public-profile/settings?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact-info%3B7d5WqrOVT6ScDrgMo80IXw%3D%3D</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <span>© 2025 Allen Thavar. All rights reserved.</span>
+    <span>Built with HTML, CSS &amp; JavaScript.</span>
+  </footer>
+
+  <!-- Project modal popup -->
+  <div id="project-modal" class="project-modal" aria-hidden="true">
+    <div class="project-modal-content">
+      <button class="project-modal-close" aria-label="Close details">×</button>
+      <h2 id="modal-title"></h2>
+      <p id="modal-body"></p>
+    </div>
+  </div>
+
+  <!-- Floating AI assistant -->
+  <div class="ai-assistant">
+    <button id="ai-toggle" class="ai-toggle" aria-label="Open assistant">🤖</button>
+
+    <div id="ai-panel" class="ai-panel" aria-hidden="true">
+      <div class="ai-header">
+        <h3>Allen's Assistant</h3>
+        <button id="ai-close" class="ai-close" aria-label="Close assistant">×</button>
+      </div>
+      <div id="ai-messages" class="ai-messages">
+        <div class="ai-message ai-message-bot">
+          Hi, I’m a mini assistant. Ask me about Allen’s skills, projects or achievements!
+        </div>
+      </div>
+      <form id="ai-form" class="ai-form">
+        <input id="ai-input" type="text" placeholder="Ask something about Allen..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+          integrity="sha512-4o8iPpZocVIoYdEx+kt1lQGjlGII4XESyqCCpt5TR1+t0NenE2no0LYhzaB41l7P4hVxF9R5xKkN2V9Q98C+3g=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- Lottie player -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+  <!-- Supabase JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  
+  <!-- Main Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
